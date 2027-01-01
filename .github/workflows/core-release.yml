@@ -3,7 +3,7 @@ name: Core Package Publish
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - 'packages/**'
 

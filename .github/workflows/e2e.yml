@@ -5,7 +5,7 @@ on:
   # renderer still boots in a production build (catches bundler / chunk-split
   # regressions that only reproduce against xmcl-electron-app/dist).
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - 'xmcl-keystone-ui/**'
       - 'xmcl-electron-app/**'
