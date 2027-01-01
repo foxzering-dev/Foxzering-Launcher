@@ -1236,8 +1236,8 @@ importers:
         specifier: ^7.4.47
         version: 7.4.47
       '@tabler/icons-webfont':
-        specifier: file:icons-webfont-3.64.0.tgz
-        version: file:xmcl-keystone-ui/icons-webfont-3.64.0.tgz
+        specifier: 3.64.0
+        version: 3.64.0
       '@vueuse/core':
         specifier: ^14.3.0
         version: 14.3.0(vue@3.5.33(typescript@5.9.3))
@@ -3220,9 +3220,8 @@ packages:
     resolution: {integrity: sha512-4BAffykYOgO+5nzBWYwE3W90sBgLJoUPRWWcL8wlyiM8IB8ipJz3UMJ9KXQd1RKQXpKp8Tutn80HZtWsu2u76w==}
     engines: {node: '>=10'}
 
-  '@tabler/icons-webfont@file:xmcl-keystone-ui/icons-webfont-3.64.0.tgz':
-    resolution: {integrity: sha512-Qn2ellbV1nCLUoDRjTHGZ1m5YVXJzcGn6vQHGLqOJ6mJynnv8e0llv+neRsp4m39fy+RNLqXpzq0Pn5Xuqd7+w==, tarball: file:xmcl-keystone-ui/icons-webfont-3.64.0.tgz}
-    version: 3.64.0
+  '@tabler/icons-webfont@3.64.0':
+    resolution: {integrity: sha512-Qn2ellbV1nCLUoDRjTHGZ1m5YVXJzcGn6vQHGLqOJ6mJynnv8e0llv+neRsp4m39fy+RNLqXpzq0Pn5Xuqd7+w==}
 
   '@tabler/icons@3.64.0':
     resolution: {integrity: sha512-m+HyW4yDcWhYY1nwFvSvgwx4rjKiGmPKLXsjfW3+WqMNfmOVybBRRwamQ7f6V1Da4DaLWN72To6KOgD/3G/huA==}
@@ -7878,7 +7877,7 @@ snapshots:
     dependencies:
       defer-to-connect: 2.0.1
 
-  '@tabler/icons-webfont@file:xmcl-keystone-ui/icons-webfont-3.64.0.tgz':
+  '@tabler/icons-webfont@3.64.0':
     dependencies:
       '@tabler/icons': 3.64.0
 
