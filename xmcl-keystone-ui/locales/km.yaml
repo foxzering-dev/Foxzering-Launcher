@@ -1,0 +1,815 @@
+AppShareInstanceDialog:
+  share: ចែករំលែក
+BaseSettingGeneral:
+  title: ទូទៅ
+agent:
+  confirmCancel: បោះបង់
+  marketInstall: ដំឡើង
+  marketInstalled: បានដំឡើង
+  abort: បញ្ឈប់ការបង្កើត
+  callingTool: កំពុងហៅ {name}…
+  confirmAccept: បន្ត
+  confirmAllowAll: អនុញ្ញាតទាំងអស់
+  confirmPending: កំពុងរង់ចាំការបញ្ជាក់
+  confirmTitle: បញ្ជាក់សកម្មភាព Agent
+  disabledPlaceholder: Agent ត្រូវបានបិទ
+  errorTitle: Agent ជួបកំហុស
+  notConfiguredTitle: មិនអាចប្រើ Agent
+  openSettings: បើកការកំណត់
+  reasoning: ការវែកញែក
+  bubbleQuickReply: ឆ្លើយតប
+  bubbleReply: បើកការជជែក
+  passiveGameCrashed: ហ្គេមគាំង
+  passiveGameExited: ហ្គេមបានបិទ
+  passiveGameStarted: ហ្គេមបានចាប់ផ្ដើម
+bedrock:
+  refresh: ផ្ទុកឡើងវិញ
+  play: លេង
+  download: ទាញយក
+  installedTag: បានដំឡើង
+backup:
+  instances: ហ្គេម
+  includeResourcePacks: កញ្ចប់ធនធាន
+  includeShaderPacks: កញ្ចប់ Shader
+  modsMode: ម៉ូដ
+  savesCategory: ពិភពដែលបានរក្សាទុក
+  modsCategory: ម៉ូដ
+  resourcePacksCategory: កញ្ចប់ធនធាន
+  shaderPacksCategory: កញ្ចប់ Shader
+  autoBackupStatusDisabled: បានបិទ
+  instanceMods: ម៉ូដ
+  instanceResourcePacks: កញ្ចប់ធនធាន
+  instanceShaderPacks: កញ្ចប់ Shader
+  title: បម្រុងទុក និងស្ដារ
+  launcherData: ទិន្នន័យកម្មវិធី
+  selectAll: ជ្រើសទាំងអស់
+  deselectAll: ដកការជ្រើសទាំងអស់
+  includeConfigs: ការកំណត់ និងជម្រើស
+  includeSaves: ពិភពដែលបានរក្សាទុក
+  create: បង្កើតការបម្រុងទុក
+  createError: បង្កើតការបម្រុងទុកមិនបាន
+  restore: ស្ដារ
+  restoreTitle: ស្ដារពីការបម្រុងទុក
+  preparing: កំពុងរៀបចំ...
+  elapsedTime: ពេលកន្លងទៅ
+  calculatingRemaining: កំពុងគណនា...
+  activityLog: កំណត់ហេតុសកម្មភាព
+  copyLog: ចម្លងកំណត់ហេតុ
+  openFolder: បង្ហាញក្នុងថត
+  done: រួចរាល់
+  backupDone: បម្រុងទុករួចរាល់!
+  restoreDone: ស្ដាររួចរាល់!
+  timeTaken: ប្រើពេល៖ {time}
+  destinationFile: បានរក្សាទុកនៅ៖ {path}
+  stagePreparing: កំពុងរៀបចំ
+  stageComplete: រួចរាល់
+  stageLabel: ដំណាក់កាល៖ {stage}
+baseSetting:
+  info:
+    disabled: បានបិទ
+    enabled: បានបើក
+  title: ការកំណត់ហ្គេម
+browseApp:
+  delete: លុប
+create: បង្កើត
+curseforge:
+  category: ប្រភេទ
+  createdDate: ថ្ងៃបង្កើត
+  favorites: ចំណូលចិត្ត
+  lastUpdate: ថ្ងៃធ្វើបច្ចុប្បន្នភាពចុងក្រោយ
+  releasedDate: ថ្ងៃចេញផ្សាយ
+curseforgeCategory:
+  Multiplayer: លេងច្រើននាក់
+delete:
+  'no': ទេ
+  'yes': លុប
+commandPalette:
+  instances: ហ្គេម
+  hintBack: ត្រឡប់ក្រោយ
+  hintClose: បិទ
+feedback:
+  name: មតិកែលម្អ
+  channel: ឆានែល
+  discordJoin: ចូលរួម
+  generateReport: បង្កើតរបាយការណ៍
+  qqEnterGroup: ចូលរួម
+  open: បើក
+import: នាំចូល
+instance:
+  resolution: គុណភាពបង្ហាញ
+  changeIcon: ប្ដូររូបតំណាង
+  contents: មាតិកា
+  current: ហ្គេមបច្ចុប្បន្ន
+  delete: លុបហ្គេម
+  deleteFailed: លុបហ្គេមមិនបាន
+  deleteFailedPermission: កម្មវិធីផ្សេងកំពុងប្រើឯកសារ
+  deleteFile: លុបឯកសារហ្គេម
+  duplicate: ចម្លងហ្គេម
+  duplicatedName: ឈ្មោះស្ទួន
+  envVarKey: គន្លឹះ
+  envVarValue: តម្លៃ
+  fullscreen: ពេញអេក្រង់
+  height: កម្ពស់
+  width: ទទឹង
+  monitor: អេក្រង់សម្រាប់ពេញអេក្រង់
+  monitorDefault: លំនាំដើម (អេក្រង់ចម្បង)
+  monitorNumber: អេក្រង់ទី {number}
+  monitorPrimary: ចម្បង
+  hideCard: លាក់កាតនេះ
+  moveToTop: ផ្លាស់ទៅលើគេ
+  icon: រូបតំណាង
+  iconUrl: URL រូបតំណាង
+  installModpack: ធ្វើបច្ចុប្បន្នភាពពីកញ្ចប់ម៉ូដ
+  lastPlayed: លេងចុងក្រោយ
+  launchServer: ចាប់ផ្ដើមម៉ាស៊ីនមេ
+  mcOptions: ជម្រើស Minecraft
+  name: ឈ្មោះហ្គេម
+  neverPlayed: មិនទាន់បានលេង
+  openCrashReportFolder: បើកថតរបាយការណ៍គាំង
+  openLogFolder: បើកថតកំណត់ហេតុ
+  playtime: រយៈពេលលេង
+  preExecCommand: ពាក្យបញ្ជាមុនដំណើរការ
+  requireName: ត្រូវការឈ្មោះ
+  resolutionPreset: គុណភាពបង្ហាញកំណត់ស្រាប់
+  showHiddenCards: បង្ហាញកាតដែលលាក់
+  showInstance: បង្ហាញថតហ្គេម
+  updates: បច្ចុប្បន្នភាព
+  useSharedOptions: ប្រើការកំណត់ហ្គេមរួម
+  useSharedServersList: ប្រើបញ្ជីម៉ាស៊ីនមេរួម
+  vmOptions: ជម្រើស JVM
+  vmVar: អថេរបរិស្ថាន
+  fileApi: URL API សម្រាប់ធ្វើសមកាលកម្មឯកសារ
+  iconHint: រូបតំណាងអាចជាឯកសារ ឬតំណអ៊ីនធឺណិត។
+  launchArguments: មើលពាក្យបញ្ជាចាប់ផ្ដើម
+  linkFileTitle: តើអ្នកចង់ភ្ជាប់ {file} មែនទេ?
+  mcOptionsHint: ពាក្យបញ្ជាបន្ថែមសម្រាប់ Minecraft
+  nameHint: ឈ្មោះកញ្ចប់ម៉ូដ
+  nameNoCyrillic: ឈ្មោះមិនអាចមានអក្សរ Cyrillic ទេ
+  nameReservedName: ឈ្មោះនេះប្រព័ន្ធបានរក្សាទុក មិនអាចប្រើបានទេ
+  nameTrailingDotOrSpace: ឈ្មោះមិនអាចបញ្ចប់ដោយចំណុច ឬដកឃ្លាទេ
+  preExecCommandHint: ពាក្យបញ្ជាដែលរត់មុនបើក Minecraft
+  prependCommand: ពាក្យបញ្ជាខាងមុខ
+  vmOptionsHint: ជម្រើសបន្ថែមសម្រាប់ JVM
+  vmOptionsMergeMode: បញ្ចូលជម្រើស JVM
+  vmVarHint: ចុចប៊ូតុង + ដើម្បីបន្ថែមអថេរបរិស្ថាន
+instanceFileOperation:
+  add: បន្ថែម
+  remove: ដកចេញ
+instances:
+  folder: ថត
+  add: បង្កើតហ្គេម
+  instanceCount: ហ្គេម {count}
+  addDescription: បង្កើតហ្គេមថ្មីពីដំបូង
+  edition: ប្រភេទ
+  fix: ជួសជុល
+  folderSetting: ការកំណត់ថត
+  loadingFiles: កំពុងផ្ទុកឯកសារកញ្ចប់ម៉ូដ
+  addPrismDescription: នាំចូលហ្គេមពី PrismLauncher
+  addVanilla: បង្កើតពី Minecraft ដើម
+  editionJava: Java Edition
+  editionBedrock: Bedrock Edition
+  editionBedrockWindowsOnly: Bedrock Edition គាំទ្រតែលើ Windows ប៉ុណ្ណោះ។
+  importFolderDescription: នាំចូល Minecraft មកក្នុងកម្មវិធី
+  linkSharedFolders: ចែករំលែកថតរវាងហ្គេម
+  linkFailed: ភ្ជាប់ថត {folder} ទៅថតរួមមិនបាន
+java:
+  name: Java
+  allocation: បានបែងចែក
+  change: ប្ដូរ
+  importFromFile: នាំចូល Java ពីឯកសារ
+  invalid: ទីតាំង Java មិនត្រឹមត្រូវ
+  location: ទីតាំង Java
+  maxMemory: អង្គចងចាំអតិបរមា
+  minMemory: អង្គចងចាំអប្បបរមា
+  memory: អង្គចងចាំ Java
+  memoryAuto: ស្វ័យប្រវត្តិ
+  memoryManual: កំណត់ដោយដៃ
+  openFolder: បើកថត Java
+  refresh: ស្វែងរក Java ឡើងវិញ
+  systemMemory: អង្គចងចាំទំនេរ៖ {free} / {total}
+javaUpdate:
+  ok: ធ្វើបច្ចុប្បន្នភាព
+launch:
+  cancel: បោះបង់
+  launch: ចាប់ផ្ដើមលេង
+  createShortcut: បង្កើតផ្លូវកាត់
+  forceKill: បង្ខំបិទ
+  kill: បញ្ឈប់
+  killServer: បញ្ឈប់ម៉ាស៊ីនមេ
+  launchAnyway: ចាប់ផ្ដើមទោះយ៉ាងណា
+  launchAs: ចាប់ផ្ដើមជា
+  launchTo: ចាប់ផ្ដើមទៅ
+logLevel:
+  error: កំហុស
+  success: ជោគជ័យ
+  warning: ការព្រមាន
+login:
+  login: ចូលគណនី
+  forgetPassword: ភ្លេចពាក្យសម្ងាត់?
+  signup: ចុះឈ្មោះ
+  signupDescription: ទើបមកថ្មី?
+  dropHint: ទម្លាក់តំណដែលមាន authcode នៅទីនេះ ដើម្បីចូលដោយដៃ
+  userRelogin: Token ផុតកំណត់ហើយ សូមចូលគណនីម្ដងទៀត!
+logsCrashes:
+  logs: កំណត់ហេតុ
+me:
+  news: ព័ត៌មាន
+xmclAccount:
+  accountSummary: គណនី
+minecraftFriends:
+  friends: មិត្តភក្តិ
+minecraftVersion:
+  name: ជំនាន់ Minecraft
+  all: ជំនាន់ទាំងអស់
+  release: ចេញផ្លូវការ
+  showAlpha: បង្ហាញ Snapshot
+  snapshot: Snapshot
+mod:
+  description: ការពិពណ៌នា
+  lockVersion: ចាក់សោជំនាន់
+  unlockVersion: ដោះសោជំនាន់
+  collapseAllGroups: បង្រួមក្រុមទាំងអស់
+  createGroup: បង្កើតក្រុម
+  denseView: ទិដ្ឋភាពបង្រួម
+  collapseAll: បង្រួមថតទាំងអស់
+  expandAll: ពង្រីកថតទាំងអស់
+  folderSetting: ការកំណត់ថត
+  folderColor: ពណ៌ថត
+  folderIcon: រូបតំណាងថត
+  pinGroup: ខ្ទាស់ទៅលើ
+  pinToTop: ខ្ទាស់ទៅលើ
+  pinned: បានខ្ទាស់
+  unpinGroup: ដោះខ្ទាស់ថត
+  customColor: ពណ៌ផ្ទាល់ខ្លួន
+  preview: មើលជាមុន
+  disableAll: បិទទាំងអស់
+  enableAll: បើកទាំងអស់
+  enabled: បានបើកម៉ូដ {count}
+  filter: ត្រងម៉ូដ
+  group: ដាក់ជាក្រុម
+  groupName: ឈ្មោះក្រុម
+  groupNameRequired: ត្រូវការឈ្មោះក្រុម
+  hasUpdate: ម៉ូដមានជំនាន់ថ្មី!
+  changeVersion: ប្ដូរជំនាន់
+  updateMod: ធ្វើបច្ចុប្បន្នភាពម៉ូដ
+  compatible: ម៉ូដត្រូវគ្នា។
+  incompatible: ម៉ូដមិនត្រូវគ្នា។
+  maybeCompatible: ប្រហែលជាត្រូវគ្នា។
+  mods: ម៉ូដ {count}
+  newFolder: ថតថ្មី
+  noGroupsFound: រកមិនឃើញក្រុម
+  search: ស្វែងរកម៉ូដ
+  searchGroups: ស្វែងរកក្រុម...
+  showDirectory: បង្ហាញថតម៉ូដ
+  toUpdate: បច្ចុប្បន្នភាព {count}
+  ungroup: បំបែកក្រុម
+  ungroupAll: បំបែកក្រុមទាំងអស់
+modified:
+  reset: កំណត់ឡើងវិញ
+  save: រក្សាទុក
+modpack:
+  description: ការពិពណ៌នា
+  author: ឈ្មោះអ្នកបង្កើត
+  export: នាំចេញជាកញ្ចប់ម៉ូដ
+  exportSuccess: បាននាំចេញកញ្ចប់ម៉ូដ!
+  exportFailed: នាំចេញកញ្ចប់ម៉ូដមិនបាន
+  closeDialog: យល់ហើយ
+  exportDirectory: ថតនាំចេញ
+  includes: ឯកសារដែលត្រូវបញ្ចូល
+  expandAll: ពង្រីកថតទាំងអស់
+  collapseAll: បង្រួមថតទាំងអស់
+  modpackVersion: ជំនាន់កញ្ចប់ម៉ូដ
+  selectAllFiles: ជ្រើសឯកសារទាំងអស់
+  deselectAllFiles: ដកការជ្រើសទាំងអស់
+  editProject: កែគម្រោង
+  projectGalleryAdd: បន្ថែមរូបភាព
+  projectLinks: តំណគម្រោង
+  publish: បោះពុម្ពផ្សាយ
+modrinth:
+  categories:
+    categories: ប្រភេទ
+    multiplayer: លេងច្រើននាក់
+    name: ប្រភេទ
+  description: ការពិពណ៌នា
+  downloads: ការទាញយក
+  environments:
+    all: ទាំងអស់
+  headers:
+    version: ជំនាន់
+  projectType:
+    mod: ម៉ូដ
+    modpack: កញ្ចប់ម៉ូដ
+    resourcepack: កញ្ចប់ធនធាន
+  sort:
+    downloads: ការទាញយក
+  browseUrl: បើកក្នុងកម្មវិធីរុករក {url}
+  createAt: បង្កើតនៅ
+  createCollection: បង្កើតបណ្ដុំ
+  followers: អ្នកតាមដាន
+  gallery: រូបភាព
+  license: អាជ្ញាបណ្ណ
+  loginTitle: ចូលគណនី Modrinth
+  otherVersions: ជំនាន់ផ្សេងទៀត
+  projectMembers: សមាជិកគម្រោង
+  projects: គម្រោង {count}
+  sourceUrl: កូដប្រភព
+  updateAt: ធ្វើបច្ចុប្បន្នភាព
+  versions: ជំនាន់
+  clientSide: ខាងម៉ាស៊ីនភ្ញៀវ
+  serverSide: ខាងម៉ាស៊ីនមេ
+  externalResources: ធនធានខាងក្រៅ
+  featuredVersions: ជំនាន់លេចធ្លោ
+  followedProjects: គម្រោងដែលបានតាមដាន
+  issueUrl: បញ្ហា
+  projectId: លេខគម្រោង
+  technicalInformation: ព័ត៌មានបច្ចេកទេស
+multiplayer:
+  confirm: បញ្ជាក់
+  copy: ចម្លង
+  next: បន្ទាប់
+  previous: មុន
+  addFunds: បញ្ចូលប្រាក់
+  availableBalance: ប្រាក់នៅសល់
+  billing: ការទូទាត់
+  complete: រួចរាល់
+  connectionError: ការភ្ជាប់មានបញ្ហា
+  connectedToMaster: បានភ្ជាប់ទៅម្ចាស់បន្ទប់
+  connections: លេងតាម P2P
+  togetherTagline: លេង Minecraft ជាមួយមិត្តភក្តិ
+  copied: បានចម្លង!
+  copyGroupToFriendHint: ឲ្យមិត្តភក្តិចូលក្រុមដោយលេខសម្គាល់នេះ
+  directConnection: ផ្ទាល់
+  disconnect: ផ្ដាច់
+  disconnectDescription: តើអ្នកចង់ផ្ដាច់ពីអ្នកប្រើ {user}({id}) មែនទេ?
+  disconnected: បានផ្ដាច់
+  gameAvailable: មានហ្គេម LAN
+  groupId: លេខសម្គាល់ក្រុម
+  exposedPorts: Port ដែលបានបញ្ជូនបន្ត
+news:
+  name: ព័ត៌មាន
+  sourceAll: ទាំងអស់
+blueprint:
+  import: នាំចូល
+  refresh: ផ្ទុកឡើងវិញ
+  allNamespaces: ទាំងអស់
+  delete: លុប
+  cancel: បោះបង់
+  install: ដំឡើង
+save:
+  progress:
+    all: ទាំងអស់
+  mapHintSelect: ជ្រើសរើស
+  pasteChunksCancel: បោះបង់
+  world: ពិភព
+  allowCheats: អនុញ្ញាតកូដបោក
+  createNew: បង្កើតពិភពថ្មី
+  createdWorlds: អ្នកមានពិភព {count}
+  deleteTitle: លុបពិភព
+  difficulty: កម្រិតពិបាក
+  duplicate: ចម្លងពិភព
+  export: នាំចេញពិភព
+  gameMode: របៀបលេង
+  levelName: ឈ្មោះពិភព
+  loadMap: ផ្ទុកផែនទី
+  mapError: កំហុសផែនទី
+  mapLoaded: បានផ្ទុកផែនទី
+  mapPreview: មើលផែនទី
+  resetView: កំណត់ទិដ្ឋភាពឡើងវិញ
+  clearSelection: សម្អាតការជ្រើស
+  copyChunks: ចម្លង Chunk
+  deleteChunks: លុប Chunk
+  mapLoading: កំពុងផ្ទុកផែនទី…
+  noSavesFound: រកមិនឃើញពិភព
+  openFolder: បើកថតពិភព
+  properties: លក្ខណៈពិភព
+  search: ស្វែងរកផែនទី...
+  searchSaves: ស្វែងរកពិភព
+  seed: Seed
+  showDirectory: បង្ហាញថតពិភព
+  empty: រកមិនឃើញពិភព
+screenshots:
+  sort: តម្រៀប
+  edit: កែសម្រួល
+  title: រូបថតអេក្រង់ និងរូបភាព
+  manage: គ្រប់គ្រងរូបថតអេក្រង់
+  empty: អ្នកមិនទាន់មានរូបថតអេក្រង់
+  emptyTitle: មិនទាន់មានរូបថត
+  openFolder: បើកថតរូបថត
+  playRandom: ចាក់ចៃដន្យ
+  playSequence: ចាក់តាមលំដាប់
+  backToHome: ត្រឡប់ទៅទំព័រដើម
+  import: បន្ថែមរូបថត
+  images: រូបភាព
+  copy: ចម្លងរូបភាព
+  copied: បានចម្លង!
+  setWallpaper: កំណត់ជាផ្ទៃក្រោយ
+  setIcon: កំណត់ជារូបតំណាង
+  export: រក្សាទុកឯកសារ
+  exportSelected: នាំចេញរូបដែលបានជ្រើស
+  deleteConfirmTitle: លុបរូបថត?
+  deleteSuccess: បានលុបរូបថត
+  selectedCount: បានជ្រើស៖ {count}
+  selectAll: ជ្រើសទាំងអស់
+  clearSelection: ដកការជ្រើសទាំងអស់
+  countLabel: រូបថត {count}
+  searchPlaceholder: ស្វែងរកតាមឈ្មោះ...
+  noSearchResults: រកមិនឃើញរូបថត
+  showInFolder: បង្ហាញក្នុងថត
+  sortDateDesc: ថ្មីមុន
+  sortDateAsc: ចាស់មុន
+  sortSizeDesc: ធំមុន
+  sortSizeAsc: តូចមុន
+  viewList: ទិដ្ឋភាពបញ្ជី
+  editorTitle: កែរូបថត
+  layer: ស្រទាប់
+  customColor: ពណ៌ផ្ទាល់ខ្លួន
+search:
+  local: បានដំឡើង
+server:
+  remoteAuthPassword: ពាក្យសម្ងាត់
+  remoteMemory: អង្គចងចាំ
+  remoteMods: ម៉ូដ
+  remoteWorld: ពិភព
+  launch: ចាប់ផ្ដើមម៉ាស៊ីនមេ
+  stop: បញ្ឈប់ម៉ាស៊ីនមេ
+  addServer: បន្ថែមម៉ាស៊ីនមេ
+  address: អាសយដ្ឋានម៉ាស៊ីនមេ
+  editServer: កែម៉ាស៊ីនមេ
+  expectedVersions: ជំនាន់ដែលគាំទ្រ
+  export: នាំចេញម៉ាស៊ីនមេ
+  syncMods: ធ្វើសមកាលកម្មម៉ូដ
+  ipAddress: អាសយដ្ឋាន IP
+  maxPlayers: អ្នកលេងអតិបរមា
+  onlineMode: របៀបអនឡាញ
+  pin: ខ្ទាស់ម៉ាស៊ីនមេ
+  players: អ្នកលេង
+  clearLog: សម្អាតកំណត់ហេតុ
+  log: កំណត់ហេតុម៉ាស៊ីនមេ
+  remoteActionSuccess: រួចរាល់។
+  remoteConnected: បានភ្ជាប់
+  remoteConnection: ការភ្ជាប់
+setting:
+  about: អំពី
+  appearance: រូបរាង
+  darkTheme: ផ្ទៃរូបរាង
+  general: ទូទៅ
+  javaInstaller:
+    retry: ព្យាយាមម្ដងទៀត
+  language: ភាសា
+  particleMode:
+    remove: ដកចេញ
+  replaceNatives:
+    all: ទាំងអស់
+  select: ជ្រើសរើស
+  sidebarExport: នាំចេញ
+  sidebarImport: នាំចូល
+  sidebarImportApply: អនុវត្ត
+  sidebarCategoryAll: ទាំងអស់
+  sidebarCategoryInstance: ហ្គេម
+  update: ធ្វើបច្ចុប្បន្នភាព
+  communityThemes:
+    allTags: ទាំងអស់
+  advancedJavaOptions: ជម្រើស Java កម្រិតខ្ពស់
+  advancedSettings: ការកំណត់កម្រិតខ្ពស់
+  appearanceDescription: ប្ដូររូបរាងកម្មវិធីតាមចិត្ត
+  authenticationSettings: ការផ្ទៀងផ្ទាត់គណនី
+  backdropBlur: ភាពព្រិលផ្ទៃក្រោយ
+  backgroundImage: រូបភាពផ្ទៃក្រោយ
+  backgroundImageClear: សម្អាត
+  backgroundImageDescription: ជ្រើសរូបភាពធ្វើជាផ្ទៃក្រោយ ឬសម្អាត
+  backgroundMusic: តន្ត្រីផ្ទៃក្រោយ
+  backgroundType: ប្រភេទផ្ទៃក្រោយ
+  backgroundVideo: វីដេអូផ្ទៃក្រោយ
+  changeRootLocation: ប្ដូរ
+  checkUpdate: ពិនិត្យបច្ចុប្បន្នភាព
+  darkThemeDescription: ជ្រើសផ្ទៃងងឹត ឬភ្លឺ
+  developerMode: របៀបអ្នកអភិវឌ្ឍន៍
+  disableTelemetry: បិទការផ្ញើទិន្នន័យប្រើប្រាស់
+  enableDedicatedGPUOptimization: ប្រើកាតក្រាហ្វិកដាច់ដោយឡែក
+  enableDiscord: បង្ហាញស្ថានភាពលើ Discord
+  exportSettings: នាំចេញការកំណត់
+  exportSettingsHint: រក្សាការកំណត់បច្ចុប្បន្នទៅឯកសារ
+  importSettings: នាំចូលការកំណត់
+  globalJava: Java ដែលពេញចិត្ត
+  globalSetting: ការកំណត់ហ្គេមរួម
+  installJava: ដំឡើង Java
+  java: ការកំណត់ Java
+  languageDescription: ភាសាដែលបង្ហាញ
+  latestVersion: ជំនាន់ចុងក្រោយ
+  location: ទីតាំងផ្ទុកទិន្នន័យ
+  memoryAssignment: ការបែងចែកអង្គចងចាំ
+  migrateFromOther: នាំចូលពីកម្មវិធីផ្សេង
+  minecraftOptions: ជម្រើស Minecraft
+  network: ការកំណត់បណ្ដាញ
+  officialWebsite: គេហទំព័រផ្លូវការ
+  quickLaunchSettings: ចាប់ផ្ដើមរហ័ស
+  replaceNative: ជំនួសបណ្ណាល័យ Native
+  resetAllSettings: កំណត់ទាំងអស់ឡើងវិញ
+  resetAllSettingsConfirmTitle: កំណត់ការកំណត់ទាំងអស់ឡើងវិញ?
+  resetToDefault: ត្រឡប់ទៅលំនាំដើម
+  resetTheme: កំណត់ផ្ទៃរូបរាងឡើងវិញ
+  settingsExported: បាននាំចេញការកំណត់
+  settingsImported: បាននាំចូលការកំណត់
+  showRootLocation: បង្ហាញ
+  agentControl: ការគ្រប់គ្រងដោយ Agent
+  globalSettingHint: ការកំណត់ទាំងនេះអនុវត្តលើហ្គេមទាំងអស់
+  aboutContributors: 🧑‍💻 អ្នកចូលរួម 🧑‍💻
+  aboutSponsors: 😇 អ្នកឧបត្ថម្ភ 😇
+  agentControlEnabled: បើកការគ្រប់គ្រងដោយ Agent
+  agentControlPort: Port
+  backgroundColorAbove: បង្ហាញពណ៌ផ្ទៃក្រោយជាស្រទាប់លើ
+  useDesktopBackground: ប្រើផ្ទាំងរូបភាពកុំព្យូទ័របច្ចុប្បន្ន
+  backgroundImageUrl: URL រូបភាព
+  backgroundMusicUrl: URL តន្ត្រី
+  backgroundVideoDescription: ជ្រើស ឬសម្អាតវីដេអូ
+  backgroundVideoUrl: URL វីដេអូ
+  backgroundVideoVolume: កម្រិតសំឡេងវីដេអូ
+  apiEnvironmentRestartNow: ចាប់ផ្ដើមឡើងវិញឥឡូវ
+  enableSandbox: បើក Process Sandbox
+  enterUrl: បញ្ចូល URL
+  javaProfiles: ទម្រង់ Java
+  javaVmOptionsMergeMode: បញ្ចូលគ្នានូវជម្រើស JVM
+  layoutTitle: ប្លង់ផ្ទាំង
+  expandNewInstances: ពង្រីកហ្គេមថ្មីតាមលំនាំដើម
+  linuxTitlebar: របារចំណងជើងរបស់ប្រព័ន្ធ
+  livePreview: មើលផ្ទាល់
+  resetSettingsError: កំណត់ឡើងវិញមានកំហុស៖ {error}
+  aboutLicense: អាជ្ញាបណ្ណ MIT
+  advancedSettingsHint: តំបន់គ្រោះថ្នាក់ - កំណត់ឡើងវិញ ឬគ្រប់គ្រងទិន្នន័យ
+  aiAgentApiKeyClear: សម្អាត Key
+  aiAgentApiKeySaved: បានរក្សាទុក
+  appImageAutoDownload: ទាញយកបច្ចុប្បន្នភាពស្វ័យប្រវត្តិ
+setup:
+  locale:
+    language: ភាសា
+shaderPack:
+  name: កញ្ចប់ Shader
+  disabled: Shader ដែលបានបិទ
+  enabled: Shader ដែលបានបើក
+  enable: កំពុងប្រើ {name}
+  manage: គ្រប់គ្រង Shader
+  market: ផ្សារ Shader
+  noPacks: មិនទាន់ដំឡើង Shader
+  noShaderMod: មិនទាន់ដំឡើងម៉ូដ Shader
+  search: ស្វែងរក Shader...
+  showDirectory: បង្ហាញថត Shader
+  'off': បិទ
+shared:
+  reset: កំណត់ឡើងវិញ
+  healthy: យល់ព្រម
+  add: បន្ថែម
+  author: អ្នកបង្កើត
+  back: ត្រឡប់ក្រោយ
+  cancel: បោះបង់
+  copy: ចម្លង
+  close: បិទ
+  description: ការពិពណ៌នា
+  disable: បិទដំណើរការ
+  download: ទាញយក
+  edit: កែសម្រួល
+  enable: បើកដំណើរការ
+  filter: តម្រង
+  install: ដំឡើង
+  installed: បានដំឡើង
+  name: ឈ្មោះ
+  next: បន្ទាប់
+  'no': ទេ
+  ok: យល់ព្រម
+  previous: មុន
+  refresh: ផ្ទុកឡើងវិញ
+  remove: ដកចេញ
+  save: រក្សាទុក
+  search: ស្វែងរក
+  select: ជ្រើសរើស
+  server: ម៉ាស៊ីនមេ
+  'yes': បាទ/ចាស
+  delete: លុប
+  collapse: បង្រួម
+  expand: ពង្រីក
+  openFolder: បើកថត
+  missing: បាត់
+  unused: មិនបានប្រើ
+  pressKeyCombination: ចុចគ្រាប់ចុចផ្សំ...
+  browse: រកមើល
+  checkUpgrade: ពិនិត្យបច្ចុប្បន្នភាព
+  client: ម៉ាស៊ីនភ្ញៀវ
+  copied: បានចម្លង
+  copyFailed: ចម្លងមិនបាន
+  copyFailedHint: មិនអាចចម្លងទៅក្ដារតម្បៀតខ្ទាស់
+  defaultOption: លំនាំដើម
+  failed: បរាជ័យ
+  keepSelected: រក្សាអ្វីដែលបានជ្រើស
+  manage: គ្រប់គ្រង
+  more: បន្ថែម
+  showInFolder: បង្ហាញក្នុងថត
+  skipForNow: រំលងសិន
+  upgrade: ដំឡើងជំនាន់
+  view: មើល
+  loading: កំពុងផ្ទុក...
+task:
+  manager: កម្មវិធីគ្រប់គ្រងភារកិច្ច
+  op:
+    update: ធ្វើបច្ចុប្បន្នភាព
+    export: នាំចេញ
+  cancelled: បានបោះបង់
+  clear: សម្អាតភារកិច្ចដែលចប់
+  connections: ការភ្ជាប់បណ្ដាញ
+  empty: គ្មានភារកិច្ចកំពុងដំណើរការ
+  failed: បរាជ័យ
+  nTaskRunning: ភារកិច្ច {count} កំពុងដំណើរការ
+  pause: ផ្អាក
+  running: កំពុងដំណើរការ...
+  succeed: បានបញ្ចប់
+  eta: នៅសល់ ~{time}
+  remaining: នៅសល់ {size}
+  totalRemaining: នៅសល់ {size}
+unauthenticatedWarning:
+  cancel: បោះបង់
+upstream:
+  update: ធ្វើបច្ចុប្បន្នភាព
+user:
+  name: ឈ្មោះអ្នកប្រើ
+  demo: សាកល្បង
+  demoSubtitle: សូមទិញ Minecraft
+  authMode: សេវាផ្ទៀងផ្ទាត់
+  email: អាសយដ្ឋានអ៊ីមែល
+  id: លេខសម្គាល់អ្នកប្រើ
+  nameHint: ឈ្មោះដែលបង្ហាញក្នុងហ្គេម
+  profile: ប្រវត្តិរូប
+  tokenExpired: ផុតកំណត់
+  tokenValidUntil: Token មានសុពលភាពដល់
+userService:
+  server: ម៉ាស៊ីនមេ
+  version: ជំនាន់
+  add: បន្ថែមសេវា
+  homepage: ទំព័រដើម
+  register: ចុះឈ្មោះ
+  manageServices: គ្រប់គ្រងសេវាផ្ទៀងផ្ទាត់
+userServices:
+  mojang:
+    password: ពាក្យសម្ងាត់
+    account: អាសយដ្ឋានអ៊ីមែល
+  offline:
+    account: ឈ្មោះអ្នកប្រើ
+    name: Offline
+    password: មិនត្រូវការពាក្យសម្ងាត់
+    uuid: UUID អ្នកប្រើ (មិនចាំបាច់)
+  microsoft:
+    account: គណនី Microsoft
+    deviceCode: កូដឧបករណ៍
+    password: បញ្ចូលពាក្យសម្ងាត់ក្នុងកម្មវិធីរុករក
+    useDeviceCode: ចូលដោយកូដឧបករណ៍
+userSkin:
+  reset: កំណត់ឡើងវិញ
+  save: រក្សាទុក
+  all: ទាំងអស់
+  edit: កែសម្រួល
+  import: នាំចូលស្បែក
+  importFile: បើកពីឯកសារ
+  importLink: បើកពីតំណ
+  upload: ផ្ទុកស្បែកឡើង
+  uploadFailed: ផ្ទុកស្បែកឡើងមិនបាន
+  skinType: ប្រភេទស្បែក
+  libraryTitle: ទូស្បែកក្នុងម៉ាស៊ីន
+  manage: គ្រប់គ្រង
+  currentSkin: ស្បែកបច្ចុប្បន្ន
+  newSkin: ស្បែកថ្មី
+  addNewSkin: បន្ថែមស្បែកថ្មី
+  editSkin: កែស្បែក
+  skinName: ឈ្មោះស្បែក
+  localFile: ឯកសារក្នុងម៉ាស៊ីន
+  preview: មើលស្បែក
+  saveToLibrary: រក្សាក្នុងទូ
+  saveAndEquip: រក្សាទុក និងពាក់
+  equip: ពាក់
+  equipped: បានពាក់
+  mySkins: ស្បែករបស់ខ្ញុំ
+  noSkinsFound: រកមិនឃើញស្បែក
+  skinUpdated: បានធ្វើបច្ចុប្បន្នភាពស្បែក!
+  fetch: ផ្ទុក
+gamepad:
+  enabledState: បានបើក
+  disabledState: បានបិទ
+  guide:
+    confirm: ជ្រើសរើស
+bigPicture:
+  sortName: ឈ្មោះ
+  soundEffectsOn: បានបើក
+  multiplayer: លេងច្រើននាក់
+  settings: ការកំណត់
+  play: លេង
+  instanceSettings: ជម្រើស
+  recentInstances: ហ្គេម
+  tasks: ភារកិច្ច
+  mcVersion: ជំនាន់ Minecraft
+  folder: ថត
+  unnamedInstance: ហ្គេម
+dedicatedServer:
+  title: ម៉ាស៊ីនមេ
+  subdomainSave: រក្សាទុក
+  subdomainCancel: បោះបង់
+  settings: ការកំណត់
+  advancedBadge: កម្រិតខ្ពស់
+versionCompatibility:
+  status:
+    all: ទាំងអស់
+homeNav: ទំព័រដើម
+newsOffline: មិនអាចផ្ទុកព័ត៌មានបានទេ
+newsRetry: ព្យាយាមម្ដងទៀត
+skinNav: ស្បែកតួអង្គ
+resourcepack:
+  enable: បានបើកកញ្ចប់ធនធាន {count}
+  noPacks: រកមិនឃើញកញ្ចប់ធនធាន
+  search: ស្វែងរកកញ្ចប់ធនធាន...
+  selected: កញ្ចប់ធនធានដែលបានជ្រើស
+  unselected: កញ្ចប់ធនធានមិនបានជ្រើស
+  showDirectory: បង្ហាញថតកញ្ចប់ធនធាន
+store:
+  discover: ស្វែងរកថ្មីៗ
+  empty: រកមិនឃើញកញ្ចប់ម៉ូដ
+  emptyHint: សូមប្ដូរតម្រង ឬពាក្យស្វែងរក។
+  latestMinecraft: Minecraft ជំនាន់ចុងក្រោយ
+  name: ផ្សារកញ្ចប់ម៉ូដ
+  popularity: ប្រជាប្រិយភាព
+  searchHint: ស្វែងរកម៉ូដ កញ្ចប់ម៉ូដ កញ្ចប់ធនធាន...
+  searchResult: លទ្ធផលស្វែងរក
+  trending: កំពុងពេញនិយម
+HomeJavaIssueDialog:
+  incompatibleJava: Java មិនត្រូវគ្នា
+  missingJava: គ្មាន Java
+launchStatus:
+  assigningMemory: កំពុងបែងចែកអង្គចងចាំ
+  exit: ចាកចេញពីហ្គេម?
+  launching: កំពុងចាប់ផ្ដើម...
+  checkingJavaUpdate: កំពុងពិនិត្យបច្ចុប្បន្នភាព Java...
+  updatingJava: កំពុងធ្វើបច្ចុប្បន្នភាព Java...
+  refreshingUser: កំពុងបន្ត Token អ្នកប្រើ
+  spawningProcess: កំពុងបើកដំណើរការ
+stepService: សេវាកម្ម
+stepDetails: ព័ត៌មាន
+factType: ប្រភេទ
+factVersion: ជំនាន់
+launchFailed:
+  crash: ហ្គេមបានគាំង!!
+  failedToLaunch: ចាប់ផ្ដើមហ្គេមមិនបាន
+  latestLog: កំណត់ហេតុចុងក្រោយ
+  title: ហ្គេមបានបិទដោយមានកូដខុសប្រក្រតី
+AppAddInstanceDialog:
+  createTitle: បង្កើតហ្គេម
+  serverTitle: បញ្ចូលអាសយដ្ឋានម៉ាស៊ីនមេ
+modInstall:
+  updateModLoader: ធ្វើបច្ចុប្បន្នភាព Mod Loader ផងដែរ
+  checkDependencies: ពិនិត្យម៉ូដដែលត្រូវការ
+  checkedDependencies: បានពិនិត្យម៉ូដដែលត្រូវការ
+  currentVersion: ជំនាន់ដែលបានជ្រើស
+  dependencyHint: បានដំឡើងជំនាន់ផ្សេង {version}
+  releaseOnly: រំលងជំនាន់ alpha និង beta ពេលធ្វើបច្ចុប្បន្នភាព
+  installDependencies: ដំឡើងម៉ូដដែលខ្វះ
+  installHint: នឹងដំឡើងឯកសារ {file} ជាមួយម៉ូដភ្ជាប់ {dependencies}
+  noVersionSupported: ម៉ូដនេះគាំទ្រតែ Minecraft {supported}។
+  removeUnusedLibraries: ដកអ្វីដែលមិនប្រើ
+  scanUnusedLibraries: ស្កេនបណ្ណាល័យមិនប្រើ
+  search: ស្វែងរកម៉ូដ...
+  skipVersion: រំលងម៉ូដដែលខុសជំនាន់ Minecraft
+  source: ប្រភពម៉ូដ
+  switch: ប្ដូរជំនាន់
+offlineLocked: សូមចូលគណនី Microsoft ម្តង (ឬបើករបៀបអ្នកអភិវឌ្ឍន៍) ដើម្បីប្រើគណនី Offline។
+otherServices: សេវាចូលគណនីផ្សេងទៀត
+dash:
+  greeting: សូមស្វាគមន៍ {name}
+  subtitle: ត្រៀមលេងហើយឬនៅ?
+  browse: រកមើលបណ្ណាល័យ
+  browseHint: ស្វែងរកមាតិកាសម្រាប់ហ្គេម
+  quickPlay: លេងរហ័ស
+  hub: ស្វែងរកមាតិកា
+  hubHint: កញ្ចប់ម៉ូដ ម៉ូដ និងធនធាន
+  servers: ម៉ាស៊ីនមេ
+  serversHint: លេងជាមួយមិត្តភក្តិ
+  playtime: រយៈពេលលេងរបស់អ្នក
+  allTime: សរុបទាំងអស់
+  popular: កញ្ចប់ម៉ូដពេញនិយម
+instanceSetting:
+  disableAuthlibInjector: បិទ authlib injector
+  fastLaunch: ចាប់ផ្ដើមលឿន
+  hideLauncher: លាក់កម្មវិធីក្រោយចាប់ផ្ដើម
+  icon: ជ្រើសរូបភាព
+  showLog: បង្ហាញកំណត់ហេតុ Minecraft
+  syncGameLanguage: ធ្វើសមកាលកម្មភាសាហ្គេម
+fabricVersion:
+  disable: បិទ Fabric
+  empty: គ្មានជំនាន់ Fabric សម្រាប់ Minecraft {version}
+  showSnapshot: បង្ហាញ Snapshot
+  stable: ស្ថិរភាព
+  unstable: មិនស្ថិរភាព
+forgeVersion:
+  disable: បិទ Forge
+  latest: ចុងក្រោយ
+  recommended: ណែនាំ
+signIn:
+  subtitle: ចូលប្រើគណនីរបស់អ្នក
+  remember: ចងចាំខ្ញុំ
+  offline: ចូលបែប Offline
+  local: របៀបក្នុងម៉ាស៊ីន • មិនត្រូវការអ៊ីនធឺណិត
+storeTab:
+  popular: ពេញនិយម
+  latest: ថ្មី
